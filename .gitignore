@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Scratch
+/tmp/
+*.tmp
+
+# Local Claude Code settings (not for the public repo)
+.claude/

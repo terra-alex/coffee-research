@@ -1,0 +1,12 @@
+common_name,scientific_name,group,global_share,caffeine,key_traits,notable_origins
+Arabica,Coffea arabica,Big Four,~60-70% (Arabica+Robusta >98%),moderate,"Aromatic, balanced; hybrid of Eugenioides x Canephora",Ethiopia (origin); worldwide
+Robusta,Coffea canephora,Big Four,~30-40% (Arabica+Robusta >98%),high,"Bold, bitter, full-bodied; hardy high-yield",Vietnam; Brazil; widespread
+Liberica,Coffea liberica,Big Four,<1-2% (with Excelsa),moderate,"Large teardrop beans; bold distinctive",Philippines (Barako); Malaysia
+Excelsa,Coffea liberica var. dewevrei,Big Four,<1-2% (with Liberica),lower (~0.8-1.0% some lots),"Tart, fruity, complex; often blended (Chari)",India; South Sudan; Vietnam; Uganda
+Eugenioides,Coffea eugenioides,Rare/specialty,trace,~half of Arabica,"Intense sweetness (stevia/papaya), near-zero bitterness; mother of Arabica",Colombia (Inmaculada)
+Racemosa,Coffea racemosa,Rare/specialty,trace,very low (~0.38-0.7%),"Herbal, woody, mint, liquorice; tiny beans; drought-resistant",South Africa; Zimbabwe; Mozambique
+Stenophylla,Coffea stenophylla,Rare/specialty,trace (research phase),unknown,"Tastes like Arabica but heat-tolerant; rediscovered 2021",Sierra Leone / West Africa
+Conilon,Coffea canephora var. conilon,Rare/specialty,part of Robusta share,high,"Softer, sweeter, less astringent than Robusta",Brazil
+Congensis,Coffea congensis,Wild/research,trace,unknown,"Wild species; parent of the Congusta hybrid; studied for beverage quality (JSFA 2023)",Congo River basin (Central Africa)
+Congusta,Coffea congensis x canephora,Hybrid/specialty,trace,moderate-high,"Congensis x Robusta hybrid; climate-resilient; sold by Carte Noire blended with Mundo Novo (Arabica)",India (cultivation); Central Africa (lineage)
+Brevipes,Coffea brevipes,Wild/research,trace,unknown,"Wild West/Central African species; studied for beverage quality (JSFA 2023)",West/Central Africa
