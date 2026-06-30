@@ -24,7 +24,7 @@ the two interbreed readily, which is the basis of the [[Congusta]] hybrid (*cong
 
 ## Why it's of interest
 - **Climate / flood resilience** from its riverine origin makes it attractive for breeding.
-- Studied for **beverage quality** alongside [[Stenophylla]] and *C. brevipes* in a 2023
+- Studied for **beverage quality** alongside [[Stenophylla]] and [[Brevipes]] in a 2023
   *Journal of the Science of Food and Agriculture* paper (Bertrand, Davis, et al.) — see
   [[References#Wild & alternative Coffea species]].
 

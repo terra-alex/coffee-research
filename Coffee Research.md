@@ -44,7 +44,7 @@ is the map of content (MOC); start here.
 
 ### Wild / research
 - [[Congensis]] — Central African wild species; parent of Congusta.
-- *C. brevipes* — wild species studied for beverage quality (see [[References]]); no note yet.
+- [[Brevipes]] — wild West/Central African species studied for beverage quality.
 
 ## Reference
 - [[Taxonomy]] — the *Coffea* family tree (133 species), the 2006 Excelsa

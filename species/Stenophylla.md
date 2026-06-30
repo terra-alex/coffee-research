@@ -26,7 +26,7 @@ complex [[Arabica]]**, yet **thrives at much higher temperatures and lower eleva
 making it a leading candidate for climate-resilient coffee.
 
 > [!info] Peer-reviewed sensory work
-> Assessed alongside [[Congensis]] (*C. congensis*) and *C. brevipes* in Bertrand, Davis,
+> Assessed alongside [[Congensis]] (*C. congensis*) and [[Brevipes]] (*C. brevipes*) in Bertrand, Davis,
 > et al. (2023), *J. Sci. Food Agric.* 103(7):3602–3612 — see
 > [[References#Wild & alternative Coffea species]].
 

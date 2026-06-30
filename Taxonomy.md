@@ -26,7 +26,7 @@ traditionally recognised "commercial" species — the **Big Four** — are:
 A wave of climate-resilience research and flavour-seeking specialty roasters has recently
 pushed several once-obscure species into limited commercial availability:
 [[Eugenioides]], [[Racemosa]], [[Stenophylla]], the Robusta variety [[Conilon]], and the
-hybrid [[Congusta]]. Wild species such as [[Congensis]] and *C. brevipes* are studied for
+hybrid [[Congusta]]. Wild species such as [[Congensis]] and [[Brevipes]] are studied for
 breeding and beverage quality but not yet sold standalone.
 
 ## Key relationships

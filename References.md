@@ -28,7 +28,7 @@ raw research transcripts live under `sources/` (e.g.
   and C. stenophylla) and consideration of their agronomic use.* **Journal of the Science
   of Food and Agriculture, 103(7), 3602–3612.** <https://doi.org/10.1002/jsfa.12347>
   - Sensory/agronomic assessment of three wild species relevant to climate resilience:
-    [[Stenophylla]], [[Congensis]] (*C. congensis*), and *C. brevipes*.
+    [[Stenophylla]], [[Congensis]] (*C. congensis*), and [[Brevipes]] (*C. brevipes*).
 
 ## Brewing & extraction science
 
