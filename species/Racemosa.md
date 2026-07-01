@@ -36,12 +36,21 @@ forests of South Africa, Zimbabwe, and Mozambique.** A hardy, drought-resistant 
   / Hluhluwe** (~9,000 trees). His project site **[Racemosa.coffee](https://racemosa.coffee/)**
   documents it (<500 kg/yr total). Wild racemosa is IUCN Red-Listed.
 
-> [!success] Now purchasable as green coffee (via SICC)
-> **South India Coffee Company (SICC)** lists **two green lots** — a **washed** and a
-> **natural** — both traceable to Cultivar Coffee, and ships internationally (offices in
-> India, UK, USA). See [[UK Suppliers#Rare species (home-roasting / green)]] and
-> `data/suppliers.csv`. Racemosa.coffee itself remains a project/documentation site rather
-> than a shop — see [[References#Producer / project sites (not always direct retail)]].
+> [!success] Where to buy (2026-07-01)
+> - **Roasted, UK:** **Sea Island Coffee** sells *"South Africa Elephant Coast –
+>   Racemosa"* (the Hluhluwe lot from Cultivar Coffee) — medium roast, washed, organic,
+>   125 g–1 kg, whole/ground; free UK shipping over £100, ships internationally.
+>   **Currently out of stock** (notify-me). Cup: dried mint, aniseed, liquorice,
+>   eucalyptus, quince, tangerine zest, satin finish.
+>   [Product page](https://seaislandcoffee.com/products/south-africa-racemosa). *(Lead
+>   confirmed directly by producer **Charles Denison** as the Europe/UK stockist, email
+>   2026-06-30.)*
+> - **Green, international:** **South India Coffee Company (SICC)** lists **washed** and
+>   **natural** green lots, also from Cultivar Coffee; ships India/UK/USA.
+>
+> See [[UK Suppliers#Rare species (home-roasting / green)]] and `data/suppliers.csv`.
+> **Racemosa.coffee** itself remains a project/documentation site, not a shop — see
+> [[References#Producer / project sites (not always direct retail)]].
 
 ## Sources
 See [[References]] and [[Gemini - Liberica Excelsa Rare Species (2026-06-29)]].

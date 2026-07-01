@@ -48,9 +48,11 @@ raw research transcripts live under `sources/` (e.g.
   commercial-scale racemosa planting in the world — KwaZulu-Natal coastal farms at ~150 m:
   Dolphin Coast/Ballito (~4,000 trees) & Elephant Coast/Hluhluwe (~9,000 trees); <500 kg/yr.
   Not a direct store. <https://racemosa.coffee/>
-  - Green racemosa lots (washed & natural) from Cultivar Coffee are sold via **SICC** — see
-    [SICC racemosa page](https://www.sicc.coffee/species/racemosa/) and
-    [Cultivar Coffee](https://www.sicc.coffee/farmers/cultivar-coffee/).
+  - Distribution: **green** lots (washed & natural) via **SICC**
+    ([SICC racemosa](https://www.sicc.coffee/species/racemosa/),
+    [Cultivar Coffee](https://www.sicc.coffee/farmers/cultivar-coffee/)); **roasted** in
+    the UK/Europe via **[Sea Island Coffee](https://seaislandcoffee.com/products/south-africa-racemosa)**
+    (Elephant Coast lot) — named by Denison as the Europe/UK stockist (2026-06-30).
 - **South India Coffee Company (SICC)** — researcher/supplier of climate-resilient species
   (Excelsa, Racemosa, the [[LibEx]] hybrid); species & farmer profiles at
   <https://www.sicc.coffee/>. Offices in India, UK, and USA.
