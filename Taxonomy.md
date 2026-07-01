@@ -6,7 +6,7 @@ aliases:
 tags:
   - coffee/taxonomy
   - coffee/reference
-last_updated: 2026-06-30
+last_updated: 2026-07-01
 ---
 
 # Taxonomy & Production Share
@@ -26,8 +26,8 @@ traditionally recognised "commercial" species — the **Big Four** — are:
 A wave of climate-resilience research and flavour-seeking specialty roasters has recently
 pushed several once-obscure species into limited commercial availability:
 [[Eugenioides]], [[Racemosa]], [[Stenophylla]], the Robusta variety [[Conilon]], and the
-hybrid [[Congusta]]. Wild species such as [[Congensis]] and [[Brevipes]] are studied for
-breeding and beverage quality but not yet sold standalone.
+hybrids [[Congusta]] and [[LibEx]]. Wild species such as [[Congensis]] and [[Brevipes]]
+are studied for breeding and beverage quality but not yet sold standalone.
 
 ## Key relationships
 
@@ -38,6 +38,9 @@ breeding and beverage quality but not yet sold standalone.
 - **Congusta is a man-made hybrid.** [[Congusta]] = [[Congensis]] (*C. congensis*) ×
   [[Robusta]] (*C. canephora*) — a portmanteau name. (Carte Noire's "Secrets de Nature"
   sells it *blended with* Mundo Novo, a true Arabica cultivar.)
+- **LibEx is a Liberica × Excelsa hybrid.** [[LibEx]] (*Coffea × libex*, Davis et al.) =
+  [[Liberica]] × [[Excelsa]] — natural admixture long grown as "Liberica" in Sarawak;
+  documented by Kew × SICC Labs.
 
 ```mermaid
 graph TD
@@ -47,8 +50,10 @@ graph TD
     CAN --> CGU[Congusta]:::sp
     CGN[Congensis]:::sp --> CGU
     LIB[Liberica]:::sp --> EXC[Excelsa<br/>var. dewevrei]:::sp
+    LIB --> LBX[LibEx]:::sp
+    EXC --> LBX
     classDef sp fill:#3b2417,color:#fff,stroke:#000;
-    class ARA,EUG,CAN,CON,CGU,CGN,LIB,EXC internal-link;
+    class ARA,EUG,CAN,CON,CGU,CGN,LIB,EXC,LBX internal-link;
 ```
 
 ## The Excelsa reclassification (2006)

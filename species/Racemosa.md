@@ -7,7 +7,7 @@ group: Rare / specialty
 tags:
   - coffee/species
   - coffee/rare
-last_updated: 2026-06-30
+last_updated: 2026-07-01
 ---
 
 # Racemosa
@@ -19,24 +19,29 @@ One of the rarest commercially grown coffees in the world. Endemic to the **coas
 forests of South Africa, Zimbabwe, and Mozambique.** A hardy, drought-resistant shrub.
 
 ## Profile
-- Beans are **less than a third the size** of an [[Arabica]] bean.
-- Naturally **almost caffeine-free** (~0.38–0.7%).
-- Flavour is **totally distinct** from typical coffee: herbal, woody, slightly smoky,
-  with notes of **mint and liquorice.**
+- Beans are **less than a third the size** of an [[Arabica]] bean; early ripening
+  (~60–90 days).
+- Naturally **very low caffeine** (~0.38–0.7%; SICC cites ~0.7%, "a quarter of Robusta's").
+- Agronomically hardy: built for **hot, dry, low-elevation (0–500 m)** conditions;
+  resistant to leaf rust, nematodes, and borers.
+- Flavour: **herbal, woody, slightly smoky** with **mint and liquorice** (per earlier
+  sources); SICC describes it as **light-to-medium bodied, light acidity, savoury/floral**
+  with **spice, liquorice and citrus** notes.
 
-## Why it's so scarce
-- Extremely low yield: roughly **35–100 g of green coffee per tree per year.** Trees are
-  fiercely protected.
-- The main project, **[Racemosa.coffee](https://racemosa.coffee/)** (Cultivar Coffee /
-  Charli Denison), runs farms on South Africa's **Elephant Coast (Hluhluwe)** and
-  **Dolphin Coast (Ballito)** plus Mozambique, with **under 500 kg total annual
-  production.** Small batches reach niche European roasters.
+## Producers & scarcity
+- Extremely low yield: roughly **35–100 g of green coffee per tree per year.**
+- **Cultivar Coffee** — **Charles Denison** (South Africa's only independent Q-Grader) runs
+  the **only commercial-scale racemosa planting in the world**, on two KwaZulu-Natal
+  coastal farms at ~150 m: **Dolphin Coast / Ballito** (~4,000 trees) and **Elephant Coast
+  / Hluhluwe** (~9,000 trees). His project site **[Racemosa.coffee](https://racemosa.coffee/)**
+  documents it (<500 kg/yr total). Wild racemosa is IUCN Red-Listed.
 
-> [!todo] Sourcing — no direct store yet
-> Racemosa.coffee is a **documentation/project site, not a shop** — contact them for
-> sourcing. Virtually impossible to find commercially roasted in Indonesia, and no
-> confirmed UK retail leads. See [[References#Producer / project sites (not always direct retail)]]
-> and `data/suppliers.csv`.
+> [!success] Now purchasable as green coffee (via SICC)
+> **South India Coffee Company (SICC)** lists **two green lots** — a **washed** and a
+> **natural** — both traceable to Cultivar Coffee, and ships internationally (offices in
+> India, UK, USA). See [[UK Suppliers#Rare species (home-roasting / green)]] and
+> `data/suppliers.csv`. Racemosa.coffee itself remains a project/documentation site rather
+> than a shop — see [[References#Producer / project sites (not always direct retail)]].
 
 ## Sources
 See [[References]] and [[Gemini - Liberica Excelsa Rare Species (2026-06-29)]].

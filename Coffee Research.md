@@ -7,7 +7,7 @@ aliases:
 tags:
   - moc
   - coffee
-updated: 2026-06-30
+updated: 2026-07-01
 ---
 
 # Coffee Research
@@ -41,6 +41,7 @@ is the map of content (MOC); start here.
 - [[Stenophylla]] — West Africa; rediscovered 2021; heat-tolerant.
 - [[Conilon]] — Brazilian sister variety of Robusta.
 - [[Congusta]] — *congensis* × Robusta hybrid; sold by Carte Noire.
+- [[LibEx]] — Liberica × Excelsa hybrid (*Coffea × libex*); research stage.
 
 ### Wild / research
 - [[Congensis]] — Central African wild species; parent of Congusta.

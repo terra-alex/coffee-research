@@ -59,6 +59,10 @@ For the species, see [[Excelsa]].
 ## Rare species (home-roasting / green)
 
 - **Green Coffee Collective** — green [[Stenophylla]] (and [[Excelsa]]) for home roasters.
+- **South India Coffee Company (SICC)** ✅ — green [[Racemosa]] (washed & natural lots,
+  from Charles Denison / Cultivar Coffee) and Excelsa; researcher-supplier that ships
+  internationally (India / UK / USA offices). Also evaluating the [[LibEx]] hybrid
+  (research stage, not yet retail). [SICC racemosa page](https://www.sicc.coffee/species/racemosa/).
 - Limited "rarities" drops of [[Eugenioides]] occasionally appear at **Kiss the Hippo**
   and **WatchHouse**.
 

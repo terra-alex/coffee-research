@@ -5,7 +5,7 @@ aliases:
   - External references
 tags:
   - coffee/reference
-last_updated: 2026-06-30
+last_updated: 2026-07-01
 ---
 
 # References
@@ -29,6 +29,10 @@ raw research transcripts live under `sources/` (e.g.
   of Food and Agriculture, 103(7), 3602–3612.** <https://doi.org/10.1002/jsfa.12347>
   - Sensory/agronomic assessment of three wild species relevant to climate resilience:
     [[Stenophylla]], [[Congensis]] (*C. congensis*), and [[Brevipes]] (*C. brevipes*).
+- **Royal Botanic Gardens, Kew × SICC Labs — *Coffea × libex*** (Liberica × Excelsa
+  hybrid). Genomic work found extensive natural admixture in farmed Sarawak "Liberica";
+  documented on SICC's species pages. See [[LibEx]].
+  <https://www.sicc.coffee/species/libex/>
 
 ## Brewing & extraction science
 
@@ -40,9 +44,16 @@ raw research transcripts live under `sources/` (e.g.
 ## Producer / project sites (not always direct retail)
 
 - **Racemosa.coffee** — documentation project for [[Racemosa]] (*Coffea racemosa*).
-  Cultivar Coffee (Charli Denison); farms on South Africa's Elephant Coast (Hluhluwe) and
-  Dolphin Coast (Ballito) plus Mozambique; <500 kg/yr total. Not a direct store — contact
-  for sourcing. <https://racemosa.coffee/>
+  **Cultivar Coffee / Charles Denison** (SA's only independent Q-Grader); the only
+  commercial-scale racemosa planting in the world — KwaZulu-Natal coastal farms at ~150 m:
+  Dolphin Coast/Ballito (~4,000 trees) & Elephant Coast/Hluhluwe (~9,000 trees); <500 kg/yr.
+  Not a direct store. <https://racemosa.coffee/>
+  - Green racemosa lots (washed & natural) from Cultivar Coffee are sold via **SICC** — see
+    [SICC racemosa page](https://www.sicc.coffee/species/racemosa/) and
+    [Cultivar Coffee](https://www.sicc.coffee/farmers/cultivar-coffee/).
+- **South India Coffee Company (SICC)** — researcher/supplier of climate-resilient species
+  (Excelsa, Racemosa, the [[LibEx]] hybrid); species & farmer profiles at
+  <https://www.sicc.coffee/>. Offices in India, UK, and USA.
 - **Excelsa Coffee Company** — San Diego, CA roaster + educational resource dedicated to
   [[Excelsa]] as a climate-resilient species. <https://excelsacoffee.com/>
 
