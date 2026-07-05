@@ -59,10 +59,10 @@ For the species, see [[Excelsa]].
 ## Rare species (home-roasting / green)
 
 - **Green Coffee Collective** — green [[Stenophylla]] (and [[Excelsa]]) for home roasters.
-- **Sea Island Coffee** ⟳ — **roasted** [[Racemosa]] (*"South Africa Elephant Coast –
+- **Sea Island Coffee** ✅ — **roasted** [[Racemosa]] (*"South Africa Elephant Coast –
   Racemosa"*, the Hluhluwe lot from Cultivar Coffee); medium roast, organic, 125 g–1 kg.
-  UK retailer, ships internationally. **Currently out of stock.** Producer-referred (Charles
-  Denison). [Product page](https://seaislandcoffee.com/products/south-africa-racemosa).
+  UK retailer, ships internationally. **In stock** (browser-verified 2026-07-05).
+  Producer-referred (Charles Denison). [Product page](https://seaislandcoffee.com/products/south-africa-racemosa).
 - **South India Coffee Company (SICC)** ✅ — green [[Racemosa]] (washed & natural lots,
   from Charles Denison / Cultivar Coffee) and Excelsa; researcher-supplier that ships
   internationally (India / UK / USA offices). Also evaluating the [[LibEx]] hybrid

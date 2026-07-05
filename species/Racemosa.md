@@ -40,7 +40,7 @@ forests of South Africa, Zimbabwe, and Mozambique.** A hardy, drought-resistant 
 > - **Roasted, UK:** **Sea Island Coffee** sells *"South Africa Elephant Coast –
 >   Racemosa"* (the Hluhluwe lot from Cultivar Coffee) — medium roast, washed, organic,
 >   125 g–1 kg, whole/ground; free UK shipping over £100, ships internationally.
->   **Currently out of stock** (notify-me). Cup: dried mint, aniseed, liquorice,
+>   **In stock** (browser-verified 2026-07-05). Cup: dried mint, aniseed, liquorice,
 >   eucalyptus, quince, tangerine zest, satin finish.
 >   [Product page](https://seaislandcoffee.com/products/south-africa-racemosa). *(Lead
 >   confirmed directly by producer **Charles Denison** as the Europe/UK stockist, email
